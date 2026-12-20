@@ -1,0 +1,144 @@
+
+/* Shared Wheels World navigation: light sidebar matching the reference layout */
+* { box-sizing: border-box; }
+html { min-height: 100%; }
+body {
+  margin: 0 !important;
+  min-height: 100vh;
+  width: 100%;
+  display: block !important;
+  align-items: initial !important;
+  justify-content: initial !important;
+  overflow-x: hidden;
+}
+.ww-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 9999;
+  width: 188px;
+  min-height: 100vh;
+  padding: 25px 13px 20px;
+  background: rgba(255,255,255,.97);
+  border-right: 1px solid rgba(0,0,0,.08);
+  box-shadow: 4px 0 18px rgba(0,0,0,.07);
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+.ww-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 7px 30px;
+  color: #222;
+  text-decoration: none;
+}
+.ww-brand-mark {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  color: #fff;
+  background: #c90018;
+  font-size: 22px;
+  font-weight: 800;
+  font-style: italic;
+  box-shadow: 0 4px 10px rgba(201,0,24,.2);
+}
+.ww-brand-name {
+  color: #222;
+  font-size: 16px;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+.ww-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ww-navigation a, .ww-logout {
+  min-height: 42px;
+  padding: 0 9px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 9px;
+  color: #4a4a4a;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.ww-navigation a:hover, .ww-logout:hover {
+  color: #c90018;
+  background: #fff0f1;
+  transform: translateX(2px);
+}
+.ww-icon {
+  width: 22px;
+  flex: 0 0 22px;
+  text-align: center;
+  color: #c90018;
+  font-size: 17px;
+  font-weight: 700;
+}
+.ww-nav-divider {
+  height: 1px;
+  margin: 10px 5px;
+  background: #ececec;
+}
+.ww-logout {
+  margin-top: auto;
+  color: #c90018;
+  background: #fff5f5;
+}
+.ww-main {
+  min-height: 100vh;
+  margin-left: 188px;
+  width: calc(100% - 188px);
+  padding: 22px 26px;
+}
+.ww-main > .home, .ww-main > .about {
+  max-width: 100%;
+}
+.ww-main .home-text { padding-left: 45px; }
+.ww-main .home { min-height: calc(100vh - 44px); }
+.ww-main .about { min-height: calc(100vh - 44px); }
+.ww-main .services { width: 94%; min-height: 75vh; height: auto; }
+.ww-main .container { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.ww-main .row { display: flex; flex-wrap: wrap; justify-content: center; }
+.ww-main .column { float: none; width: 33.333%; }
+.ww-main .Blog-container { justify-content: center; }
+@media (max-width: 760px) {
+  .ww-sidebar { width: 72px; padding: 16px 7px; }
+  .ww-brand { justify-content: center; padding: 0 0 24px; }
+  .ww-brand-name, .ww-navigation a span:not(.ww-icon), .ww-logout span:not(.ww-icon) { display: none; }
+  .ww-navigation a, .ww-logout { justify-content: center; padding: 0; }
+  .ww-main { margin-left: 72px; width: calc(100% - 72px); padding: 15px; }
+  .ww-main .home-text { padding-left: 10px; }
+  .ww-main .column { width: 100%; text-align: center; }
+  .ww-main .services { padding: 20px; }
+}
+
+
+/* Original Wheels World logo */
+.ww-brand {
+  justify-content: center;
+  padding: 4px 3px 28px;
+}
+.ww-brand-logo {
+  display: block;
+  width: 148px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+  transform: none !important;
+}
+.ww-brand-logo:hover { transform: none !important; }
+@media (max-width: 760px) {
+  .ww-brand-logo { width: 48px; }
+}
